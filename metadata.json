@@ -1,0 +1,5 @@
+{
+  "name": "FlavorCraft: AI Recipe Generator",
+  "description": "Generate personalized recipes based on your ingredients and dietary preferences using AI.",
+  "requestFramePermissions": []
+}
